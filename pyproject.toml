@@ -1,0 +1,22 @@
+[project]
+name = "tsr-robustness-benchmark"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "nubek", email = "jakubpluta@proton.me" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "huggingface-hub>=2.4.0",
+    "jupyter>=1.1.1",
+    "kagglehub>=1.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
+    "pandas>=3.1.1",
+    "pillow>=13.0.0",
+    "scikit-learn>=1.9.1",
+    "timm>=1.0",
+    "torch>=2.0",
+    "torchvision>=0.15",
+]
